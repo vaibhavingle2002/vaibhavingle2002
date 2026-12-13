@@ -18,6 +18,7 @@
   <a href="https://github.com/vaibhavingle2002?tab=repositories">
     <img src="https://img.shields.io/github/stars/vaibhavingle2002?label=Total%20Stars&style=for-the-badge&color=ff9900&logo=github" alt="Total Stars" />
   </a>
+  <img src="https://img.shields.io/github/last-commit/vaibhavingle2002/vaibhavingle2002?label=Last%20Commit&style=for-the-badge&color=232F3E&logo=git" alt="Last Commit" />
 </p>
 
 <p align="center">
@@ -54,8 +55,8 @@
 ## 📊 GitHub Analytics & DevOps Dashboard
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vaibhavingle2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=ff9900&title_color=ff9900&icon_color=ff9900" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavingle2002&layout=compact&langs_count=8&theme=tokyonight&border_color=ff9900&title_color=ff9900" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vaibhavingle2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=ff9900&title_color=ff9900&icon_color=ff9900" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavingle2002&layout=compact&langs_count=8&theme=tokyonight&border_color=ff9900&title_color=ff9900" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -63,11 +64,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavingle2002&theme=tokyo-night&bg_color=1a1b27&color=ff9900&line=ff9900&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://ghchart.rshah.org/ff9900/vaibhavingle2002" alt="GitHub Contribution Chart" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vaibhavingle2002&theme=tokyonight&no-frame=false&no-bg=false&margin-w=10&column=6" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/github/repo-size/vaibhavingle2002/vaibhavingle2002?label=Profile%20Repo%20Size&style=for-the-badge&color=232F3E&logo=github" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/vaibhavingle2002/vaibhavingle2002?label=Last%20Commit&style=for-the-badge&color=ff9900&logo=git" alt="Last Commit" />
 </p>
 
 ---
