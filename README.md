@@ -6,19 +6,19 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF9900&center=true&vCenter=true&width=650&lines=AWS+DevOps+Engineer+(Fresher);Cloud+Infrastructure+%26+CI%2FCD+Automation;Kubernetes+(EKS)+%26+Terraform+Enthusiast;Building+Scalable+%26+Secure+Cloud+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=AWS+DevOps+Engineer+(Fresher);Cloud+Infrastructure+%26+CI%2FCD+Automation;Kubernetes+(EKS)+%26+Terraform+Enthusiast;Building+Scalable+%26+Secure+Cloud+Solutions" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vaibhavingle2002&label=Profile%20Views&color=ff9900&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vaibhavingle2002&label=Profile%20Views&color=f97316&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/vaibhavingle2002?tab=followers">
-    <img src="https://img.shields.io/github/followers/vaibhavingle2002?label=Followers&style=for-the-badge&color=232F3E&logo=github" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/vaibhavingle2002?label=Followers&style=for-the-badge&color=0f172a&logo=github" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/vaibhavingle2002?tab=repositories">
-    <img src="https://img.shields.io/github/stars/vaibhavingle2002?label=Total%20Stars&style=for-the-badge&color=ff9900&logo=github" alt="Total Stars" />
+    <img src="https://img.shields.io/github/stars/vaibhavingle2002?label=Total%20Stars&style=for-the-badge&color=f97316&logo=github" alt="Total Stars" />
   </a>
-  <img src="https://img.shields.io/github/last-commit/vaibhavingle2002/vaibhavingle2002?label=Last%20Commit&style=for-the-badge&color=232F3E&logo=git" alt="Last Commit" />
+  <img src="https://img.shields.io/github/last-commit/vaibhavingle2002/vaibhavingle2002?label=Last%20Commit&style=for-the-badge&color=0f172a&logo=git" alt="Last Commit" />
 </p>
 
 <p align="center">
@@ -55,21 +55,16 @@
 ## 📊 GitHub Analytics & DevOps Dashboard
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vaibhavingle2002&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=ff9900&title_color=ff9900&icon_color=ff9900" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavingle2002&layout=compact&langs_count=8&theme=tokyonight&border_color=ff9900&title_color=ff9900" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vaibhavingle2002&show_icons=true&theme=buefy&include_all_commits=true&count_private=true&border_color=f97316&title_color=0f172a&icon_color=f97316" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavingle2002&layout=compact&langs_count=8&theme=buefy&border_color=f97316&title_color=0f172a" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaibhavingle2002&theme=tokyonight&border=ff9900&ring=ff9900&fire=ff9900&currStreakLabel=ff9900" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=vaibhavingle2002&theme=default&border=f97316&ring=f97316&fire=f97316&currStreakLabel=0f172a" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ff9900/vaibhavingle2002" alt="GitHub Contribution Chart" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/repo-size/vaibhavingle2002/vaibhavingle2002?label=Profile%20Repo%20Size&style=for-the-badge&color=232F3E&logo=github" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/vaibhavingle2002/vaibhavingle2002?label=Last%20Commit&style=for-the-badge&color=ff9900&logo=git" alt="Last Commit" />
+  <img src="https://ghchart.rshah.org/f97316/vaibhavingle2002" alt="GitHub Contribution Chart" />
 </p>
 
 ---
