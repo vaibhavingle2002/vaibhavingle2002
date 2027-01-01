@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7AA2F7&center=true&vCenter=true&width=760&lines=AWS+DevOps+Engineer+(Fresher)+%7C+Immediate+joiner;12+services+on+Kubernetes+with+autoscaling+and+alerts;10-stage+Jenkins+pipeline+%2B+Argo+CD+GitOps;Hyderabad+%7C+open+to+Pune+and+Bengaluru" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=7AA2F7&center=true&vCenter=true&width=760&lines=AWS+DevOps+Engineer+(Fresher)+%7C+Immediate+joiner;AWS+primary+%7C+Azure+and+GCP+working+knowledge;12+services+on+Kubernetes+with+autoscaling+and+alerts;10-stage+Jenkins+pipeline+%2B+Argo+CD+GitOps;Hyderabad+%7C+open+to+Pune+and+Bengaluru" alt="Typing intro" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ## `$ kubectl get engineer vaibhav -o yaml`
 
 <p align="center">
-  <img src="assets/engineer.svg" width="860" alt="Profile shown as a Kubernetes manifest: AWS DevOps Engineer, fresher, open to work, Hyderabad, joining within 15 days" />
+  <img src="assets/engineer.svg" width="860" alt="Profile shown as a Kubernetes manifest: AWS DevOps Engineer, fresher, open to work, Hyderabad, joining within 15 days, AWS primary with Azure and GCP working knowledge" />
 </p>
 
 <details>
@@ -43,7 +43,9 @@ spec:
   experience: AWS Cloud Engineer Intern (6 months)
   clouds:
     primary: AWS
-    workingKnowledge: [Azure, GCP]
+    workingKnowledge:
+      azure: [Azure VMs, AKS, ACR, App Service, Azure DevOps]
+      gcp: [Compute Engine, GKE, Cloud Run, Cloud SQL]
   stack:
     containers: [Docker, Kubernetes, Helm]
     cicd: [Jenkins, Argo CD, GitHub Actions]
@@ -113,12 +115,13 @@ flowchart LR
 | Area | Tools |
 | :--- | :--- |
 | **AWS** | EC2, S3, VPC, IAM, ALB, Auto Scaling, RDS, Route 53, Lambda, ECS Fargate, EKS, ECR, Secrets Manager, EventBridge, SES, CloudWatch |
+| **Azure** (working knowledge) | Azure VMs, App Service, Blob Storage, VNet, AKS, ACR, Azure DevOps, Azure Monitor |
+| **GCP** (working knowledge) | Compute Engine, GKE, Cloud Run, Cloud SQL |
 | **Containers and Kubernetes** | Docker, Kubernetes, Amazon EKS, kOps, Helm, Ingress, StatefulSets, HPA |
 | **CI/CD and GitOps** | Jenkins, GitHub Actions, AWS CodePipeline, CodeBuild, Argo CD |
 | **Infrastructure as Code** | Terraform, Ansible |
 | **Monitoring and DevSecOps** | Prometheus, Grafana, SonarQube, Trivy |
 | **Scripting** | Python (Boto3), Bash, YAML |
-| **Working knowledge** | Azure, GCP |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
